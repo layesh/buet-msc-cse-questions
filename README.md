@@ -6,6 +6,10 @@ This repository contains a compiled list of questions from previous years' **M.S
 
 ## 📌 Table of Contents
 
+### 📅 Preparation Roadmap
+- [📅 6-Week Study Plan & Exam Day Strategy](study_plan.md)
+- [📝 60-Question Practice Bank with Solutions](practice_questions_and_solutions.md)
+
 ### 📅 Past Question Papers & Solutions
 - [April 2017 Session](April_2017.md)
 - [October 2017 Session](October_2017.md)
@@ -18,6 +22,8 @@ This repository contains a compiled list of questions from previous years' **M.S
 - [Database Management Systems (DBMS)](topics/database_management_systems.md)
 - [Operating Systems (OS)](topics/operating_systems.md)
 - [Computer Networks (CN)](topics/computer_networks.md)
+- [Digital Logic Design (DLD)](topics/digital_logic_design.md)
+- [Object-Oriented Programming (OOP) & C/C++](topics/oop_and_programming.md)
 - [Computer Architecture & Microprocessors](topics/computer_architecture.md)
 - [Theory of Computation & Compiler Design](topics/theory_of_computation_and_compilers.md)
 - [Discrete Mathematics](topics/discrete_mathematics.md)
